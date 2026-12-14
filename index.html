@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050914">
+<meta name="description" content="KN OTIMIZE — painel de dicas e ajustes para jogos no iPhone e iOS.">
+<title>kn otimize</title>
+<style>
+:root{--bg:#050914;--panel:#0b1425;--panel2:#101e35;--blue:#28a8ff;--cyan:#72d7ff;--muted:#91a3bd;--line:#1d3554;--white:#eef7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12345b 0%,#071225 40%,var(--bg) 75%);color:var(--white);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #18314f;background:#050914bb;position:sticky;top:0;backdrop-filter:blur(14px);z-index:2}
+.brand{font-weight:900;letter-spacing:.8px;font-size:21px}.brand span{color:var(--blue);text-shadow:0 0 18px #168bff}.status{font-size:11px;color:#8fffc5;border:1px solid #1b7658;border-radius:30px;padding:6px 10px}
+main{max-width:920px;margin:auto;padding:28px 18px 50px}.hero{text-align:center;padding:34px 12px 28px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:3px;font-weight:800}.hero h1{font-size:clamp(34px,8vw,58px);line-height:1;margin:14px 0 12px;letter-spacing:-2px}.hero h1 span{color:var(--blue);text-shadow:0 0 28px #087fff}.hero p{color:var(--muted);max-width:540px;margin:0 auto;line-height:1.6}.device{display:inline-flex;gap:8px;align-items:center;color:#c9e9ff;background:#0d2039;border:1px solid #1c4770;border-radius:30px;padding:8px 13px;margin-top:20px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.card{background:linear-gradient(145deg,#10213a,#091323);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 12px 35px #0004}.icon{width:42px;height:42px;border-radius:12px;background:#12375a;color:var(--cyan);display:grid;place-items:center;font-size:21px;box-shadow:inset 0 0 18px #168bff22}.card h2{font-size:17px;margin:15px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 16px}.btn{display:inline-block;border:1px solid #267dc0;color:#c9edff;background:#0b2945;border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px;cursor:pointer}.btn:hover{background:#10416c}.section-title{font-size:20px;margin:30px 0 12px}.guide{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}.guide h3{font-size:14px;margin:0 0 7px}.guide p{font-size:13px;color:var(--muted);line-height:1.55;margin:0}.notice{margin-top:22px;padding:15px;border:1px solid #6b5424;background:#211b0d;border-radius:13px;color:#e8d7a9;font-size:12px;line-height:1.55}.footer{text-align:center;color:#637894;font-size:11px;padding:26px 0 8px}
+.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:20px;z-index:5}.modal.show{display:flex}.modalbox{max-width:470px;width:100%;background:#0b1729;border:1px solid #24527a;border-radius:18px;padding:22px;box-shadow:0 20px 70px #000b}.modalbox h2{margin:0 0 10px}.modalbox p,.modalbox li{color:#b6c7dc;font-size:14px;line-height:1.55}.close{float:right;background:none;color:#b9dfff;border:0;font-size:22px;cursor:pointer}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.guide{grid-template-columns:1fr}.card{padding:17px}.hero{padding-top:28px}header{padding:17px 18px}}
+</style>
+</head>
+<body>
+<header><div class="brand">kn <span>otimize</span></div><div class="status">● PAINEL iOS</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">PERFORMANCE • CONTROLE • ESTABILIDADE</div>
+<h1>KN <span>OTIMIZE</span></h1>
+<p>Seu painel de orientações para configurar o iPhone e deixar os jogos mais estáveis, sem promessas falsas ou alterações arriscadas.</p>
+<div class="device"> &nbsp; Feito para iPhone e iOS</div>
+</section>
+<section class="grid">
+<div class="card"><div class="icon">◉</div><h2>Otimização FPS</h2><p>Dicas para reduzir interrupções e manter uma experiência de jogo mais estável.</p><button class="btn" onclick="openGuide('fps')">VER AJUSTES</button></div>
+<div class="card"><div class="icon">⌁</div><h2>Otimização de rede</h2><p>Confira sua conexão e veja boas práticas para evitar instabilidade durante partidas.</p><button class="btn" onclick="openGuide('rede')">VER AJUSTES</button></div>
+<div class="card"><div class="icon">▧</div><h2>Otimização gráfica</h2><p>Encontre um equilíbrio entre qualidade visual, temperatura e fluidez.</p><button class="btn" onclick="openGuide('grafico')">VER AJUSTES</button></div>
+</section>
+<h2 class="section-title">Ajustes rápidos para iPhone</h2>
+<section class="guide">
+<article><h3>🔋 Antes de jogar</h3><p>Feche tarefas que não está usando, mantenha o iOS atualizado e evite jogar enquanto o iPhone estiver muito quente.</p></article>
+<article><h3>📶 Conexão estável</h3><p>Prefira uma rede Wi‑Fi confiável, aproxime-se do roteador e pause downloads grandes durante a partida.</p></article>
+<article><h3>🎮 Gráficos do jogo</h3><p>Se houver quedas de fluidez, teste uma qualidade gráfica menor e mantenha a taxa de quadros em uma opção estável disponível no jogo.</p></article>
+<article><h3>🌡️ Temperatura</h3><p>Retire capas muito grossas durante sessões longas, evite sol direto e faça uma pausa se o aparelho aquecer demais.</p></article>
+</section>
+<div class="notice"><strong>Importante:</strong> um site aberto no Safari não consegue alterar diretamente o FPS do iPhone, a potência do Wi‑Fi ou as configurações internas do iOS. O KN OTIMIZE oferece orientações seguras; os ajustes precisam ser feitos nos Ajustes do iPhone ou dentro do próprio jogo.</div>
+<div class="footer">kn otimize • painel demonstrativo para iOS</div>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modalbox"><button class="close" onclick="closeGuide()" aria-label="Fechar">×</button><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
+<script>
+const guides={
+fps:{title:"Otimização FPS",body:"<ul><li>Ative o modo de desempenho ou FPS alto dentro do jogo, se disponível.</li><li>Reduza efeitos e sombras se notar travamentos.</li><li>Feche apps que estejam usando muitos recursos.</li><li>Evite jogar enquanto o iPhone estiver aquecendo ou carregando sob carga intensa.</li></ul>"},
+rede:{title:"Otimização de rede",body:"<ul><li>Use uma rede Wi‑Fi estável e com bom sinal.</li><li>Evite downloads e streaming em outros aparelhos durante a partida.</li><li>Se a conexão oscilar, reinicie o roteador quando for conveniente.</li><li>Compare Wi‑Fi e dados móveis para identificar qual conexão está mais estável.</li></ul>"},
+grafico:{title:"Otimização gráfica",body:"<ul><li>Comece com gráficos equilibrados e aumente aos poucos.</li><li>Se houver aquecimento ou quedas de FPS, reduza sombras e efeitos.</li><li>Use apenas opções disponíveis nas configurações oficiais do jogo.</li><li>Não instale perfis ou aplicativos desconhecidos que prometem desbloquear recursos.</li></ul>"}
+};
+function openGuide(key){document.getElementById("modalTitle").textContent=guides[key].title;document.getElementById("modalBody").innerHTML=guides[key].body;document.getElementById("modal").classList.add("show")}
+function closeGuide(){document.getElementById("modal").classList.remove("show")}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeGuide()});
+</script>
+</body></html>
